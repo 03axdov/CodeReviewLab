@@ -11,7 +11,7 @@ public class SearchFile {
             System.exit(2);
         }
 
-        String pattern = args[0]; // not used yet
+        String pattern = args[0];
         Path file = Path.of(args[1]);
 
         try (BufferedReader reader = Files.newBufferedReader(file)) {
